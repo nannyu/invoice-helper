@@ -1,0 +1,20 @@
+{
+  "_comment": "发票助手配置文件模板 - 请复制为 config.json 并填写",
+
+  "_section_required": "=== 必填信息 ===",
+  "company_name": "",
+  "tax_id": "",
+  "email": "",
+
+  "_section_optional": "=== 可选信息 ===",
+  "phone": "",
+  "address": "",
+  "bank_name": "",
+  "bank_account": "",
+
+  "_section_smtp": "=== SMTP邮件配置（可选，配置后可自动发送PDF到邮箱）===",
+  "smtp_server": "",
+  "smtp_port": 465,
+  "smtp_user": "",
+  "smtp_password": ""
+}

@@ -1,0 +1,13 @@
+# 配置文件包含敏感信息（企业税号、SMTP密码等）
+config.json
+
+# 下载的发票PDF
+pdfs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
